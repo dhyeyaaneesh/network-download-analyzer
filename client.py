@@ -9,7 +9,7 @@ filename = input("Enter file name: ")
 
 speeds = []
 
-for hour in range(5):
+for hour in range(24):
 
     print("\nDownload attempt", hour + 1)
 
@@ -54,7 +54,7 @@ for hour in range(5):
 
     if hour < 23:
         print("Waiting for next scheduled download...\n")
-        time.sleep(5)
+        time.sleep(3600)
 
 print("\n===== STATISTICS =====")
 avg_speed = sum(speeds) / len(speeds)
